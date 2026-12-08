@@ -1,10 +1,10 @@
 {
     "homepage": "https://github.com/doitsujin/dxvk",
     "description": "A Vulkan-based translation layer for Direct3D 9/10/11",
-    "version": "3.2",
+    "version": "3.2.1",
     "license": "Zlib",
-    "url": "https://github.com/doitsujin/dxvk/releases/download/v3.2/dxvk-3.2.tar.gz",
-    "hash": "17449ed21602377971289eb2984750699825ac1bac3bbfa2426b2bba0f355692",
+    "url": "https://github.com/doitsujin/dxvk/releases/download/v3.2.1/dxvk-3.2.1.tar.gz",
+    "hash": "18798917339c189a6b310f7f72a52fb85bbffc3b2c947b7934b5d271e522405c",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/doitsujin/dxvk/releases/download/v$version/dxvk-$version.tar.gz"
