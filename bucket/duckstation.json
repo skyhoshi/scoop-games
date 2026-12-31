@@ -2,11 +2,11 @@
     "homepage": "https://github.com/stenzek/duckstation/",
     "description": "A fast PlayStation 1 emulator for PC and Android",
     "license": "GPL-3.0-only",
-    "version": "20261226-gc9c53b0",
+    "version": "20261231-gc3d9e03",
     "architecture": {
         "64bit": {
             "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
-            "hash": "ce22b844ac3c90fa26bed5addf9c26e20d3540b71c4e9246a14b6fdc341042fb"
+            "hash": "7b3dba0d8a335329ea61ac8d045a6d63a6eeeb3768cc23519a0726b13f8bbd1c"
         }
     },
     "installer": {
